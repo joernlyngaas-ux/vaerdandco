@@ -24,8 +24,8 @@ a:focus-visible{outline:2px solid #000000;outline-offset:2px}
 .vx>summary{list-style:none;cursor:pointer}
 .vx>summary::-webkit-details-marker{display:none}
 .vx>summary:focus-visible{outline:2px solid #000000;outline-offset:4px}
-/* mobile only */
-@media (max-width: 640px){.vr{min-height:100vh !important;min-height:100svh !important}.vr>.vf{flex:0 0 auto !important}}
+/* short pages fill the screen, footer at the bottom */
+.vr{min-height:100vh;min-height:100svh}.vr>.vf{flex:0 0 auto !important}.vr>.vm{flex:1 0 auto;justify-content:center}
 .vmn{display:none}
 .vmn>summary{list-style:none;cursor:pointer}
 .vmn>summary::-webkit-details-marker{display:none}
